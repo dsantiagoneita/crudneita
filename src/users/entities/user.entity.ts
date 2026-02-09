@@ -6,8 +6,8 @@ export class User {
   id: string;
 
   @Column({ type: 'varchar', length: 255 })
-  name;
+  name: string;
 
   @Column({ type: 'varchar', length: 255 })
-  lastName;
+  lastName: string;
 }

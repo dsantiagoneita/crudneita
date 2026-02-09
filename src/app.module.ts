@@ -13,7 +13,7 @@ import config from './config';
 @Module({
   imports: [
     ConfigModule.forRoot({
-      envFilePath: enviroments[process.env.NODE_ENV || '.env'],
+      envFilePath: enviroments[process.env.NODE_ENV || 'dev'],
       load: [config],
       isGlobal: true,
       validationSchema: Joi.object({
